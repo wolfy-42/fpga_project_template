@@ -614,3 +614,34 @@ core RTL files to the batch project first).
 - 2026-11-10 (latest): rules.md rule 23 added (git identity wolfy-42 before commit/push, restore the original = remove the local override after the push). Local identity is currently set to wolfy-42 (first commit still pending); remove it after the first push.
 - 2026-11-10 (latest): initial commit f3f5db0 (author wolfy-42). Remote origin = git@github.com:wolfy-42/fpga_project_template.git added; first push FAILED from the Claude session (Permission denied (publickey), no SSH key here) - push from a shell with the key: git push -u origin master. Local identity wolfy-42 stays set until the push succeeds, then remove it (rules.md rule 23).
 - 2026-11-10 (latest): dev/tools/peakrdl history rewritten locally: the 3 commits with the old author/committer now wolfy-42 / wolfy-42 (hashes changed: HEAD 9da2125 -> dadbe12); backup bundle in the session scratchpad only. origin/main on GitHub still has the OLD commits: publishing needs a force push from the submodule (git push --force-with-lease origin main) with the right credentials. The superproject initial commit was amended to point at dadbe12 (not pushed yet).
+- 2026-11-10 (latest): local git identity override removed at the user's request (global identity applies again); before the first push set user.name/user.email to wolfy-42 again (rules.md rule 23). Commit aca68cf keeps author wolfy-42. This note is uncommitted.
+- 2026-11-10 (latest): rules.md rule 23 changed (user): project identity wolfy-42 only for the commit; restored (local override removed) right after the commit and before every push. Local override removed now; the push uses the global identity.
+
+## Session summary 2026-11-10 (resume here)
+**Git**
+- New repo on `master`, one commit `aca68cf` "Initial commit" (author wolfy-42), 114 files + submodule
+  `dev/tools/peakrdl` (gitlink dadbe12). Old history (142 MB) is in `archive/git_old` (git-ignored; view with
+  `git --git-dir=archive/git_old --work-tree=. log`). `archive/`, `references/`, `.vscode/`, `dev/builds/loads/*`,
+  `dev/builds/vivado/*`, `dev/rdl/generated/html/` are not in git.
+- Remote `origin` = git@github.com:wolfy-42/fpga_project_template.git. NOT PUSHED: every push fails with
+  `Permission denied (publickey)` (this computer has no key accepted for that GitHub account; needs a key or token for
+  the wolfy-42 account and the repo must exist, empty). Submodule: history rewritten locally (old author -> wolfy-42);
+  needs `git -C dev/tools/peakrdl push --force-with-lease origin main` once access works.
+- Uncommitted now: `rules.md` (rule 23 fixed), `current_state.md` (notes). Commit them with the wolfy-42 identity
+  (rule 23: set local identity before the commit, remove it right after, push with the original identity).
+- Local git identity override: none (global identity applies).
+
+**RTL / build (nothing re-elaborated or built since the last full build 2026-11-09 - run an RTL elaboration or
+`-tclargs nobuild` first)**
+- `core_revision_csr_if` kept, now instantiated in core.sv and a manager-modport port of `core_revision_csr`; the
+  1 s tick, irq_in (tied 0) / irq (unconnected) logic moved to core.sv (no `irq_combined` signal).
+- `axil_switch_csr_wrap` has `NUM_MI` parameter (error if != 4) and runs on `system_interconnect_reset_n`
+  (BD `interconnect_aresetn`, released before `peripheral_aresetn`, PG164); rules_hdl.md rule 5 extended.
+- Build scripts: sim scripts take the compiled library folder from env var `SIM_LIB_DIR`; make targets
+  `html-server-start` / `html-server-stop` (dev/rdl); file headers have no "Updated" history, Author = wolfy-42.
+- Rules: rules.md 22 (unused files -> `archive/`, never deleted), 23 (git identity); rule 11 excludes generated/html.
+
+**Open items (openitems.md)**: OI.4.2 (irq sources/destination), OI.5.2 (CSR naming convention), OI.6.1 (duplicate RDL
+refresh), OI.7.1 (complete the property list in the RDL include file; user has the list).
+**Next**: fix GitHub access and push (both repos); elaborate/build the RTL; answer the open items above; optionally
+clean names from the ignored folders (`dev/builds/loads`, `.vivado-ai`) and `archive/git_old`.
