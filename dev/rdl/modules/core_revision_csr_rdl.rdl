@@ -1,0 +1,283 @@
+//--------------------------------------------------------------------------------------------------
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+//
+// Project      : FPGA Project Template
+// Author       : wolfy-42
+// Created      : 2026-10-13
+//--------------------------------------------------------------------------------------------------
+// Description  : SystemRDL register definition file for the core (top) module: module name,
+//                scratch register, revision, interrupt registers, build information and up-time.
+//                The build values come from the one-line files core_revision_csr_*_value.rdl in
+//                this folder, written by the Vivado build script (proc core_revision_csr); each one
+//                is included as the last line of its register and sets the field name, bit range
+//                and reset value.
+//                Naming style: every addrmap, register and field has a "name" and a "desc" with
+//                the same text (SystemRDL cannot reference one property from the other, so the
+//                text is written twice).
+//--------------------------------------------------------------------------------------------------
+
+addrmap core_revision_csr_rdl {
+    default accesswidth = 32;
+    // same name and desc text as the instance in the documentation address map (the name is the
+    // same as the description, starting with the size of the region)
+    name = "64 KB: AXI4 Lite registers with the revision and build information of the FPGA.";
+    desc = "64 KB: AXI4 Lite registers with the revision and build information of the FPGA.";
+
+    // Register types are declared by name, instead of being defined
+    // anonymously inline at each instantiation below. They are scoped to
+    // this addrmap (not file-global).
+
+    //----------------------------------------------------------------------------------------------
+    // Module name: ASCII, 16 characters, null padded. The four registers read as one string
+    // {MODULE_NAME_3, MODULE_NAME_2, MODULE_NAME_1, MODULE_NAME_0}: the first character is in bits
+    // [31:24] of MODULE_NAME_3 (highest address) and the last character is in bits [7:0] of
+    // MODULE_NAME_0. This module is named "core".
+    //----------------------------------------------------------------------------------------------
+    reg module_name_3_t {
+        name = "ASCII module name, characters 1-4 (first character in bits [31:24]). Null padded to 16 characters in total.";
+        desc = "ASCII module name, characters 1-4 (first character in bits [31:24]). Null padded to 16 characters in total.";
+        field {
+            name = "Module name characters 1-4";
+            desc = "Module name characters 1-4";
+            hw = na;
+            sw = r;
+        } MODULE_NAME[31:0] = 0x636F7265; // "core"
+    };
+
+    reg module_name_2_t {
+        name = "ASCII module name, characters 5-8.";
+        desc = "ASCII module name, characters 5-8.";
+        field {
+            name = "Module name characters 5-8";
+            desc = "Module name characters 5-8";
+            hw = na;
+            sw = r;
+        } MODULE_NAME[31:0] = 0x00000000; // "\0\0\0\0"
+    };
+
+    reg module_name_1_t {
+        name = "ASCII module name, characters 9-12.";
+        desc = "ASCII module name, characters 9-12.";
+        field {
+            name = "Module name characters 9-12";
+            desc = "Module name characters 9-12";
+            hw = na;
+            sw = r;
+        } MODULE_NAME[31:0] = 0x00000000; // "\0\0\0\0"
+    };
+
+    reg module_name_0_t {
+        name = "ASCII module name, characters 13-16 (last character in bits [7:0]).";
+        desc = "ASCII module name, characters 13-16 (last character in bits [7:0]).";
+        field {
+            name = "Module name characters 13-16";
+            desc = "Module name characters 13-16";
+            hw = na;
+            sw = r;
+        } MODULE_NAME[31:0] = 0x00000000; // "\0\0\0\0"
+    };
+
+    //----------------------------------------------------------------------------------------------
+    // Scratch register for software read/write testing (not seen by the hardware)
+    //----------------------------------------------------------------------------------------------
+    reg scratch_register_t {
+        name = "Scratch register for software read/write testing.";
+        desc = "Scratch register for software read/write testing.";
+        field {
+            name = "Scratch value";
+            desc = "Scratch value";
+            hw = na;
+            sw = rw;
+        } SCRATCH_REGISTER[31:0] = 0x12345678;
+    };
+
+    //----------------------------------------------------------------------------------------------
+    // Module revision
+    //----------------------------------------------------------------------------------------------
+    reg module_revision_t {
+        name = "Module revision. The core/top module holds the FPGA revision; a lower-level module holds the revision of that module.";
+        desc = "Module revision. The core/top module holds the FPGA revision; a lower-level module holds the revision of that module.";
+        field {
+            name = "Reg block ID";
+            desc = "Reg block ID";
+            hw = na;
+            sw = r;
+        } VERSION_ID[31:24] = 0x01;
+        field {
+            name = "Major version number";
+            desc = "Major version number"; // intended for major compatibility changes (redefining existing registers))
+            hw = na;
+            sw = r;
+        } VERSION_MAJOR[23:16] = 0x01;
+        field {
+            name = "Minor version number";
+            desc = "Minor version number"; // intended for minor changes (eg. adding new registers)
+            hw = na;
+            sw = r;
+        } VERSION_MINOR[15:8] = 0x00;
+        field {
+            name = "Revision number";
+            desc = "Revision number";
+            hw = na;
+            sw = r;
+        } VERSION_REV[7:0] = 0x00;
+    };
+
+    //----------------------------------------------------------------------------------------------
+    // Interrupt registers, 32 interrupts: bit N of each register belongs to interrupt N.
+    // All bits are active high. All interrupts are disabled after reset (IRQ_ENABLE = 0x0).
+    // The block has a single active-high interrupt output (hwif_out.IRQ_PENDING.intr): the OR of
+    // all pending bits whose enable bit is 1.
+    //----------------------------------------------------------------------------------------------
+
+    // IRQ Enable (mask): a pending bit only drives the interrupt output when its enable bit is 1
+    reg irq_enable_t {
+        name = "Control register - interrupt enable/mask, active high: bit N = 1 enables interrupt N, bit N = 0 disables (masks) it. All interrupts are disabled after reset (0x0).";
+        desc = "Control register - interrupt enable/mask, active high: bit N = 1 enables interrupt N, bit N = 0 disables (masks) it. All interrupts are disabled after reset (0x0).";
+        field {
+            name = "Interrupt enable bits: 1 = enabled, 0 = disabled (default)";
+            desc = "Interrupt enable bits: 1 = enabled, 0 = disabled (default)";
+            hw = r;
+            sw = rw;
+        } IRQ_ENABLE[31:0] = 0x0;
+    };
+
+    // IRQ Pending (sticky, write 1 to clear)
+    reg irq_pending_t {
+        name = "Status register - interrupt pending, sticky bits, active high: bit N = 1 means interrupt N is pending (set on a rising edge of interrupt input N), 0 = not pending. Write 1 to clear, writing 0 has no effect. The module has a single interrupt output signal (active high): the OR of all pending bits whose IRQ_ENABLE bit is 1.";
+        desc = "Status register - interrupt pending, sticky bits, active high: bit N = 1 means interrupt N is pending (set on a rising edge of interrupt input N), 0 = not pending. Write 1 to clear, writing 0 has no effect. The module has a single interrupt output signal (active high): the OR of all pending bits whose IRQ_ENABLE bit is 1.";
+        field {
+            name = "Interrupt pending bits: 1 = pending, 0 = not pending";
+            desc = "Interrupt pending bits: 1 = pending, 0 = not pending";
+            hw = w;
+            sw = rw;
+            woclr;          // write 1 to clear
+            // When a pending bit is set: change "posedge" below to one of
+            //   posedge  - set on a rising edge of the input (0 -> 1)
+            //   negedge  - set on a falling edge of the input (1 -> 0)
+            //   bothedge - set on any change of the input
+            //   level    - set while the input is high (write "level intr;" or just "intr;")
+            // Interrupt fields are sticky (they stay set until cleared by software).
+            posedge intr;   // creates the interrupt output of this register block
+        } IRQ_PENDING[31:0] = 0x0;
+    };
+
+    // IRQ Raw (live value of the interrupt inputs)
+    reg irq_raw_t {
+        name = "Status register - raw interrupt values, active high: bit N shows the live value of interrupt input N (1 = input high, 0 = input low), not sticky.";
+        desc = "Status register - raw interrupt values, active high: bit N shows the live value of interrupt input N (1 = input high, 0 = input low), not sticky.";
+        field {
+            name = "Raw interrupt bits: 1 = input high, 0 = input low";
+            desc = "Raw interrupt bits: 1 = input high, 0 = input low";
+            hw = w;
+            sw = r;
+        } IRQ_RAW[31:0] = 0x0;
+    };
+
+    // IRQ Force: the RTL ORs these bits into the interrupt inputs (pending and raw), so software can
+    // emulate an interrupt.
+    // The reference slides link force to pending with a user property; PeakRDL-regblock ignores
+    // user properties (it would have no effect on the generated RTL), so it is left commented out:
+    // property intr_post { type = string; component = reg | field; };
+    reg irq_force_t {
+        name = "Control register - interrupt force, active high: write 1 to bit N to emulate interrupt N, write 0 to clear (default 0, nothing forced).";
+        desc = "Control register - interrupt force, active high: write 1 to bit N to emulate interrupt N, write 0 to clear (default 0, nothing forced).";
+        field {
+            name = "Interrupt force bits: 1 = forced, 0 = not forced (default)";
+            desc = "Interrupt force bits: 1 = forced, 0 = not forced (default)";
+            hw = r;
+            sw = rw;
+            // intr_post = "IRQ_PENDING";  // no effect with PeakRDL-regblock, see above
+        } IRQ_FORCE[31:0] = 0x0;
+    };
+
+    //----------------------------------------------------------------------------------------------
+    // Build information: these registers get their reset value from a one-line file written at
+    // FPGA build time, which is included as the last line of the register (the field name, bit
+    // range and value, e.g. "BUILD_DATE[31:0] = 0x20261029;").
+    //----------------------------------------------------------------------------------------------
+
+    reg build_time_t {
+        name = "FPGA build time";
+        desc = "FPGA build time";
+        field {
+            name = "Build time";
+            desc = "Build time";
+            hw = na;
+            sw = r;
+        }
+`include "core_revision_csr_build_time_value.rdl"
+    };
+
+    reg build_date_t {
+        name = "FPGA build date";
+        desc = "FPGA build date";
+        field {
+            name = "Build date";
+            desc = "Build date";
+            hw = na;
+            sw = r;
+        }
+`include "core_revision_csr_build_date_value.rdl"
+    };
+
+    reg build_githash_t {
+        name = "Git commit hash (top 32 bits)";
+        desc = "Git commit hash (top 32 bits)";
+        field {
+            name = "Git hash";
+            desc = "Git hash";
+            hw = na;
+            sw = r;
+        }
+`include "core_revision_csr_build_githash_value.rdl"
+    };
+
+    reg jenkins_build_number_t {
+        name = "Build number from Jenkins automation environment. 0 indicates manual build.";
+        desc = "Build number from Jenkins automation environment. 0 indicates manual build.";
+        field {
+            name = "Jenkins build number";
+            desc = "Jenkins build number";
+            hw = na;
+            sw = r;
+        }
+`include "core_revision_csr_jenkins_build_number_value.rdl"
+    };
+
+    //----------------------------------------------------------------------------------------------
+    // FPGA up-time in seconds: counts a 1-second pulse from the hardware (incr input), wraps around
+    //----------------------------------------------------------------------------------------------
+    reg fpga_uptime_t {
+        name = "FPGA up-time in seconds, incrementing.";
+        desc = "FPGA up-time in seconds, incrementing.";
+        field {
+            name = "Up-time in seconds";
+            desc = "Up-time in seconds";
+            hw = na;
+            sw = r;
+            counter;        // incremented by 1 on every hardware incr pulse (one per second)
+        } FPGA_UPTIME[31:0] = 0x0;
+    };
+
+    // the addresses are back to back and must increase
+    module_name_0_t         MODULE_NAME_0        @ 0x00;
+    module_name_1_t         MODULE_NAME_1        @ 0x04;
+    module_name_2_t         MODULE_NAME_2        @ 0x08;
+    module_name_3_t         MODULE_NAME_3        @ 0x0C;
+    scratch_register_t      SCRATCH_REGISTER     @ 0x10;
+    module_revision_t       MODULE_REVISION      @ 0x14;
+    irq_enable_t            IRQ_ENABLE           @ 0x18;
+    irq_pending_t           IRQ_PENDING          @ 0x1C;
+    irq_raw_t               IRQ_RAW              @ 0x20;
+    irq_force_t             IRQ_FORCE            @ 0x24;
+    build_time_t            BUILD_TIME           @ 0x28;
+    build_date_t            BUILD_DATE           @ 0x2C;
+    build_githash_t         BUILD_GITHASH        @ 0x30;
+    jenkins_build_number_t  JENKINS_BUILD_NUMBER @ 0x34;
+    fpga_uptime_t           FPGA_UPTIME          @ 0x38;
+
+    // the pending bits only raise the interrupt output when the matching enable bit is set
+    IRQ_PENDING.IRQ_PENDING->enable = IRQ_ENABLE.IRQ_ENABLE;
+};

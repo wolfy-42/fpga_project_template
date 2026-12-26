@@ -1,0 +1,3 @@
+# generated html documentation (rebuilt by make rdl; build_rdl.py deletes generated/ first,
+# so this rule lives here and not inside generated/html)
+generated/html/

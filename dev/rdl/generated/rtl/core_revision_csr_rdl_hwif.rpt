@@ -1,0 +1,6 @@
+hwif_in.IRQ_PENDING.IRQ_PENDING.next[31:0]
+hwif_in.IRQ_RAW.IRQ_RAW.next[31:0]
+hwif_in.FPGA_UPTIME.FPGA_UPTIME.incr
+hwif_out.IRQ_ENABLE.IRQ_ENABLE.value[31:0]
+hwif_out.IRQ_PENDING.intr
+hwif_out.IRQ_FORCE.IRQ_FORCE.value[31:0]

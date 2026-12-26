@@ -1,0 +1,6 @@
+
+
+
+   fix the run rdl inside the vivado compile script
+
+ ... reached viado properties function  

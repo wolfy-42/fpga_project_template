@@ -1,0 +1,3 @@
+[submodule "dev/tools/peakrdl"]
+	path = dev/tools/peakrdl
+	url = git@github.com:wolfy-42/peakrdl_ai_installation_manager.git

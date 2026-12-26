@@ -1,0 +1,47 @@
+//--------------------------------------------------------------------------------------------------
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+//
+// Project      : FPGA Project Template
+// Author       : wolfy-42
+// Created      : 2026-10-13
+//--------------------------------------------------------------------------------------------------
+// Description  : System-level address map used for full-chip HTML documentation generation
+//                (peakrdl html).
+//--------------------------------------------------------------------------------------------------
+
+addrmap fpga_top_address_map_documentation_csr_rdl {
+    name = "System-level address map of the FPGA, used for the full-chip documentation.";
+    desc = "System-level address map of the FPGA, used for the full-chip documentation.";
+
+    // define a dummy component for reserving ranges; default is 64KB (16-bits)
+    mem rsvd_range #(longint unsigned MEMSIZE_KB=64) {mementries=MEMSIZE_KB*1024; memwidth=8;};
+
+    // base addresses
+    core_revision_csr_rdl core_revision_csr_rdl                 @ 0xA0010000;
+    external rsvd_range PLACEHOLDER[3]                          @ 0xA0020000 += 0x00010000;
+
+    // virtual examples (not in the block design): how third-party IP or PS peripheral address
+    // spaces are shown in the documentation
+    external rsvd_range #(.MEMSIZE_KB(128)) axi_bram_ctrl_0     @ 0x001000000000;
+    external rsvd_range #(.MEMSIZE_KB(1024)) axi_bram_ctrl_1    @ 0x001100000000;
+    external rsvd_range #(.MEMSIZE_KB(16*1024*1024)) PL_DDR     @ 0x002000000000;
+
+    // name (the Name column of the html documentation) and description of every instance above;
+    // the name is the same text as the description, and the text always starts with the size of
+    // the region
+    core_revision_csr_rdl->name = "64 KB: AXI4 Lite registers with the revision and build information of the FPGA.";
+    core_revision_csr_rdl->desc = "64 KB: AXI4 Lite registers with the revision and build information of the FPGA.";
+
+    PLACEHOLDER->name           = "64 KB each (3 ranges): address ranges reserved after the Core Revision CSR block.";
+    PLACEHOLDER->desc           = "64 KB each (3 ranges): address ranges reserved after the Core Revision CSR block.";
+
+    axi_bram_ctrl_0->name       = "128 KB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the first AXI BRAM controller.";
+    axi_bram_ctrl_0->desc       = "128 KB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the first AXI BRAM controller.";
+
+    axi_bram_ctrl_1->name       = "1 MB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the second AXI BRAM controller.";
+    axi_bram_ctrl_1->desc       = "1 MB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the second AXI BRAM controller.";
+
+    PL_DDR->name                = "16 GB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the DDR memory attached to the programmable logic.";
+    PL_DDR->desc                = "16 GB: example (virtual, not in the design) of a third-party IP or PS peripheral address space: the DDR memory attached to the programmable logic.";
+};

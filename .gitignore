@@ -1,0 +1,22 @@
+# python caches
+__pycache__/
+*.pyc
+
+# Vivado MCP session logs
+.vivado-ai/
+
+# Vivado temporary files
+.Xil/
+
+# macOS folder settings
+.DS_Store
+
+# user reference material (not part of the project)
+references/
+
+# archived build outputs (bit/pdi, xsa, reports), keep only the folder
+dev/builds/loads/*
+!dev/builds/loads/.gitkeep
+
+# archive of unused files and the old git history (not part of the project)
+archive/

@@ -1,0 +1,136 @@
+//--------------------------------------------------------------------------------------------------
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+//
+// Project      : FPGA Project Template
+// Author       : wolfy-42
+// Created      : 2026-10-13
+//--------------------------------------------------------------------------------------------------
+// Description  : PeakRDL-Regblock SystemRDL UDP (property extension) definitions. Compile this
+//                file prior to other SystemRDL sources. See:
+//                https://peakrdl-regblock.readthedocs.io/en/latest/udps/intro.html
+//                build_rdl.py passes this file first on every peakrdl command line.
+//                None of these properties is used yet; without this file, using one of them in
+//                a module is a compile error.
+//
+//                | Property        | On       | What it does                                        |
+//                |-----------------|----------|-----------------------------------------------------|
+//                | buffer_reads    | register | read value comes from a snapshot buffer, not live - |
+//                |                 |          | atomic reads of wide values split across registers  |
+//                |                 |          | (e.g. a 64-bit counter)                             |
+//                | rbuffer_trigger | register | names the register whose read takes the snapshot    |
+//                | buffer_writes   | register | writes are staged and committed together later -    |
+//                |                 |          | atomic multi-register updates                       |
+//                | wbuffer_trigger | register | names the register whose write commits the staged   |
+//                |                 |          | values                                              |
+//                | rd_swacc        | field    | one-cycle pulse to hardware when software reads the |
+//                |                 |          | field (e.g. clear-on-read, FIFO pop)                |
+//                | wr_swacc        | field    | one-cycle pulse to hardware when software writes    |
+//                |                 |          | the field (e.g. command/strobe registers)           |
+//--------------------------------------------------------------------------------------------------
+
+// Marks a register as one whose read value is captured into a holding
+// buffer on a triggering access, rather than read live. Use this when a
+// multi-register value (e.g. a wide counter split across several 32-bit
+// registers) must be read as an atomic snapshot: software reads the
+// trigger register first, which latches all buffered registers in the
+// group, then reads the rest from the buffer so they can't change
+// mid-sequence. Apply to each register that should come from the buffer.
+// Example - one 64-bit register read as two 32-bit words; reading the low
+// word snapshots all 64 bits, the high word is then read from the snapshot:
+//     reg {
+//         regwidth = 64;
+//         buffer_reads = true;
+//         field { sw = r; hw = w; } CNT[63:0];
+//     } WIDE_CNT @ 0x00;
+property buffer_reads {
+    component = reg;
+    type = boolean;
+};
+
+// Identifies the register whose read access triggers the snapshot capture
+// for a buffer_reads group. Set it on each buffered register, pointing to
+// the trigger register, so the generator knows which access latches the
+// buffered values. A reference to another register must be assigned at
+// addrmap level (reg->property = ...), not inside the reg body.
+// Example - CNT_HI is read from a snapshot taken when CNT_LO is read:
+//     reg { field { sw = r; hw = w; } CNT_LO[31:0]; } CNT_LO @ 0x08;
+//     reg {
+//         buffer_reads = true;
+//         field { sw = r; hw = w; } CNT_HI[31:0];
+//     } CNT_HI @ 0x0C;
+//     CNT_HI->rbuffer_trigger = CNT_LO;
+property rbuffer_trigger {
+    component = reg;
+    type = ref;
+};
+
+// Marks a register as one whose write value is held in a staging buffer
+// and only committed to hardware on a triggering access, rather than
+// applied immediately. Use this when a multi-register value must be
+// updated atomically: software writes all the buffered registers first,
+// then writes the trigger register last to commit them all together.
+// Example - one 64-bit register written as two 32-bit words; writing the
+// high word commits all 64 bits to hardware at once:
+//     reg {
+//         regwidth = 64;
+//         buffer_writes = true;
+//         field { sw = rw; hw = r; } LIMIT[63:0] = 0;
+//     } WIDE_LIMIT @ 0x10;
+property buffer_writes {
+    component = reg;
+    type = boolean;
+};
+
+// Identifies the register whose write access triggers the atomic commit
+// for a buffer_writes group. Set it on each buffered register, pointing to
+// the trigger register, so the generator knows which write applies all
+// previously staged values. A reference to another register must be
+// assigned at addrmap level (reg->property = ...), not inside the reg body.
+// Example - stage COEF_A and COEF_B, then write APPLY to commit both:
+//     reg {
+//         buffer_writes = true;
+//         field { sw = rw; hw = r; } COEF_A[31:0] = 0;
+//     } COEF_A @ 0x18;
+//     reg {
+//         buffer_writes = true;
+//         field { sw = rw; hw = r; } COEF_B[31:0] = 0;
+//     } COEF_B @ 0x1C;
+//     reg { field { sw = w; hw = na; singlepulse; } GO[0:0] = 0; } APPLY @ 0x20;
+//     COEF_A->wbuffer_trigger = APPLY;
+//     COEF_B->wbuffer_trigger = APPLY;
+property wbuffer_trigger {
+    component = reg;
+    type = ref;
+};
+
+// Exposes a single-cycle hardware strobe that pulses whenever software
+// reads this field, regardless of the field's own access mode. Use this
+// to trigger a side effect in hardware on read (e.g. clear-on-read
+// status, pop-on-read FIFO) without encoding that behavior into the
+// field's access type itself.
+// Example - pop a FIFO when software reads its data register; the RTL gets
+// the strobe hwif_out.FIFO_DATA.DATA.rd_swacc:
+//     reg {
+//         field { sw = r; hw = w; rd_swacc = true; } DATA[31:0];
+//     } FIFO_DATA @ 0x24;
+property rd_swacc {
+    component = field;
+    type = boolean;
+};
+
+// Exposes a single-cycle hardware strobe that pulses whenever software
+// writes this field, regardless of the field's own access mode. Use this
+// to trigger a side effect in hardware on write (e.g. a command/strobe
+// register, or logging that a value was updated) without encoding that
+// behavior into the field's access type itself.
+// Example - start a command when software writes the opcode; the RTL gets
+// the strobe hwif_out.CMD.OPCODE.wr_swacc next to the value
+// hwif_out.CMD.OPCODE.value:
+//     reg {
+//         field { sw = rw; hw = r; wr_swacc = true; } OPCODE[7:0] = 0;
+//     } CMD @ 0x28;
+property wr_swacc {
+    component = field;
+    type = boolean;
+};

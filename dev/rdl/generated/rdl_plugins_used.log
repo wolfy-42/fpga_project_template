@@ -1,0 +1,11 @@
+RDL registers last generated on 2026-11-09T20:57:28-0500 with peakrdl 1.5.0.
+importers:
+exporters:
+	html --> peakrdl-html 2.12.2
+	regblock --> peakrdl-regblock 1.3.1
+	docx --> peakrdl-docx 0.4.6
+	markdown --> peakrdl_markdown 1.0.3
+	python --> peakrdl-python 4.0.0
+	c-header --> peakrdl-cheader 1.1.0
+	uvm --> peakrdl-uvm 2.4.0
+	pdflight --> peakrdl-pdflight 0.1.1
