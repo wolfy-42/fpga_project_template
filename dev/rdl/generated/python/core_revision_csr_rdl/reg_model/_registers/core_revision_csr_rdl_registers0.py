@@ -44,29 +44,29 @@ from ...lib import FieldSizeProps, FieldMiscProps
 
 
 
-from .fields import core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls
-from .fields import core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls
-from .fields import core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls
-from .fields import core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls
-from .fields import core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls
-from .fields import core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls
-from .fields import core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls
-from .fields import core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls
-from .fields import core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls
-from .fields import core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls
-from .fields import core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls
-from .fields import core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls
-from .fields import core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls
-from .fields import core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls
-from .fields import core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls
-from .fields import core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls
-from .fields import core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls
-from .fields import core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls
+from .fields import core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls
+from .fields import core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls
+from .fields import core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls
+from .fields import core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls
+from .fields import core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls
+from .fields import core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls
+from .fields import core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls
+from .fields import core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls
+from .fields import core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls
+from .fields import core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls
+from .fields import core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls
+from .fields import core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls
+from .fields import core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls
+from .fields import core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls
+from .fields import core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls
+from .fields import core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls
+from .fields import core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls
+from .fields import core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls
 
 # register definitions
     
     
-class core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(RegReadOnly):
+class core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -101,7 +101,7 @@ class core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(RegReadOnly):
 
         # build the field attributes
         
-        self.__MODULE_NAME:core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls = core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls(
+        self.__MODULE_NAME:core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls = core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -136,7 +136,7 @@ class core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(RegReadOnly):
     # build the properties for the fields
     
     @property
-    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls:
+    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls:
         """
         Property to access MODULE_NAME field of the register
 
@@ -168,7 +168,7 @@ class core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(RegReadOnly):
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -199,7 +199,7 @@ class core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(RegReadOnly):
 
     
     
-class core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(RegReadOnly):
+class core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -232,7 +232,7 @@ class core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(RegReadOnly):
 
         # build the field attributes
         
-        self.__MODULE_NAME:core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls = core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls(
+        self.__MODULE_NAME:core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls = core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -267,7 +267,7 @@ class core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(RegReadOnly):
     # build the properties for the fields
     
     @property
-    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls:
+    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls:
         """
         Property to access MODULE_NAME field of the register
 
@@ -299,7 +299,7 @@ class core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(RegReadOnly):
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -330,7 +330,7 @@ class core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(RegReadOnly):
 
     
     
-class core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(RegReadOnly):
+class core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -363,7 +363,7 @@ class core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(RegReadOnl
 
         # build the field attributes
         
-        self.__MODULE_NAME:core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls = core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls(
+        self.__MODULE_NAME:core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls = core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -398,7 +398,7 @@ class core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(RegReadOnl
     # build the properties for the fields
     
     @property
-    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls:
+    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls:
         """
         Property to access MODULE_NAME field of the register
 
@@ -430,7 +430,7 @@ class core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(RegReadOnl
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -461,7 +461,7 @@ class core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(RegReadOnl
 
     
     
-class core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(RegReadOnly):
+class core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -496,7 +496,7 @@ class core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(RegReadOnly):
 
         # build the field attributes
         
-        self.__MODULE_NAME:core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls = core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls(
+        self.__MODULE_NAME:core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls = core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -531,7 +531,7 @@ class core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(RegReadOnly):
     # build the properties for the fields
     
     @property
-    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls:
+    def MODULE_NAME(self) -> core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls:
         """
         Property to access MODULE_NAME field of the register
 
@@ -563,7 +563,7 @@ class core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(RegReadOnly):
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -594,7 +594,7 @@ class core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(RegReadOnly):
 
     
     
-class core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(RegReadWrite):
+class core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls(RegReadWrite):
     """
     Class to represent a register in the register model
 
@@ -627,7 +627,7 @@ class core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(RegReadWri
 
         # build the field attributes
         
-        self.__SCRATCH_REGISTER:core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls = core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls(
+        self.__SCRATCH_REGISTER:core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls = core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -669,7 +669,7 @@ class core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(RegReadWri
     # build the properties for the fields
     
     @property
-    def SCRATCH_REGISTER(self) -> core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls:
+    def SCRATCH_REGISTER(self) -> core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls:
         """
         Property to access SCRATCH_REGISTER field of the register
 
@@ -701,7 +701,7 @@ class core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(RegReadWri
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -732,7 +732,7 @@ class core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(RegReadWri
 
     
     
-class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly):
+class core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -767,7 +767,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
 
         # build the field attributes
         
-        self.__VERSION_REV:core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls = core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls(
+        self.__VERSION_REV:core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls = core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=8,
@@ -779,7 +779,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
             logger_handle=logger_handle+'.VERSION_REV',
             inst_name='VERSION_REV',
             field_type=int)
-        self.__VERSION_MINOR:core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls = core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls(
+        self.__VERSION_MINOR:core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls = core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=8,
@@ -791,7 +791,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
             logger_handle=logger_handle+'.VERSION_MINOR',
             inst_name='VERSION_MINOR',
             field_type=int)
-        self.__VERSION_MAJOR:core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls = core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls(
+        self.__VERSION_MAJOR:core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls = core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=8,
@@ -803,7 +803,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
             logger_handle=logger_handle+'.VERSION_MAJOR',
             inst_name='VERSION_MAJOR',
             field_type=int)
-        self.__VERSION_ID:core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls = core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls(
+        self.__VERSION_ID:core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls = core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=8,
@@ -838,7 +838,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
     # build the properties for the fields
     
     @property
-    def VERSION_REV(self) -> core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls:
+    def VERSION_REV(self) -> core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls:
         """
         Property to access VERSION_REV field of the register
 
@@ -857,7 +857,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
         """
         return self.__VERSION_REV
     @property
-    def VERSION_MINOR(self) -> core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls:
+    def VERSION_MINOR(self) -> core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls:
         """
         Property to access VERSION_MINOR field of the register
 
@@ -876,7 +876,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
         """
         return self.__VERSION_MINOR
     @property
-    def VERSION_MAJOR(self) -> core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls:
+    def VERSION_MAJOR(self) -> core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls:
         """
         Property to access VERSION_MAJOR field of the register
 
@@ -895,7 +895,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
         """
         return self.__VERSION_MAJOR
     @property
-    def VERSION_ID(self) -> core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls:
+    def VERSION_ID(self) -> core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls:
         """
         Property to access VERSION_ID field of the register
 
@@ -929,23 +929,23 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
     # nodes:4
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["VERSION_REV"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["VERSION_REV"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["VERSION_MINOR"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["VERSION_MINOR"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["VERSION_MAJOR"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["VERSION_MAJOR"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["VERSION_ID"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["VERSION_ID"]) -> 'core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls': ...
                 
 
     @overload
-    def get_child_by_system_rdl_name(self, name: str) -> Union['core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls', ]: ...
+    def get_child_by_system_rdl_name(self, name: str) -> Union['core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls', 'core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls', ]: ...
 
     def get_child_by_system_rdl_name(self, name: Any) -> Any:
         return super().get_child_by_system_rdl_name(name)
@@ -980,7 +980,7 @@ class core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(RegReadOnly
 
     
     
-class core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(RegReadWrite):
+class core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls(RegReadWrite):
     """
     Class to represent a register in the register model
 
@@ -1017,7 +1017,7 @@ class core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(RegReadWrite
 
         # build the field attributes
         
-        self.__IRQ_ENABLE:core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls = core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls(
+        self.__IRQ_ENABLE:core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls = core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1059,7 +1059,7 @@ class core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(RegReadWrite
     # build the properties for the fields
     
     @property
-    def IRQ_ENABLE(self) -> core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls:
+    def IRQ_ENABLE(self) -> core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls:
         """
         Property to access IRQ_ENABLE field of the register
 
@@ -1091,7 +1091,7 @@ class core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(RegReadWrite
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1122,7 +1122,7 @@ class core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(RegReadWrite
 
     
     
-class core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(RegReadWrite):
+class core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls(RegReadWrite):
     """
     Class to represent a register in the register model
 
@@ -1165,7 +1165,7 @@ class core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(RegReadWrite):
 
         # build the field attributes
         
-        self.__IRQ_PENDING:core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls = core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls(
+        self.__IRQ_PENDING:core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls = core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1207,7 +1207,7 @@ class core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(RegReadWrite):
     # build the properties for the fields
     
     @property
-    def IRQ_PENDING(self) -> core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls:
+    def IRQ_PENDING(self) -> core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls:
         """
         Property to access IRQ_PENDING field of the register
 
@@ -1239,7 +1239,7 @@ class core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(RegReadWrite):
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1270,7 +1270,7 @@ class core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(RegReadWrite):
 
     
     
-class core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(RegReadOnly):
+class core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -1307,7 +1307,7 @@ class core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(RegReadOnly):
 
         # build the field attributes
         
-        self.__IRQ_RAW:core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls = core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls(
+        self.__IRQ_RAW:core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls = core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1342,7 +1342,7 @@ class core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(RegReadOnly):
     # build the properties for the fields
     
     @property
-    def IRQ_RAW(self) -> core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls:
+    def IRQ_RAW(self) -> core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls:
         """
         Property to access IRQ_RAW field of the register
 
@@ -1374,7 +1374,7 @@ class core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(RegReadOnly):
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1405,7 +1405,7 @@ class core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(RegReadOnly):
 
     
     
-class core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(RegReadWrite):
+class core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls(RegReadWrite):
     """
     Class to represent a register in the register model
 
@@ -1442,7 +1442,7 @@ class core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(RegReadWrite)
 
         # build the field attributes
         
-        self.__IRQ_FORCE:core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls = core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls(
+        self.__IRQ_FORCE:core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls = core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1484,7 +1484,7 @@ class core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(RegReadWrite)
     # build the properties for the fields
     
     @property
-    def IRQ_FORCE(self) -> core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls:
+    def IRQ_FORCE(self) -> core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls:
         """
         Property to access IRQ_FORCE field of the register
 
@@ -1516,7 +1516,7 @@ class core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(RegReadWrite)
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1547,7 +1547,7 @@ class core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(RegReadWrite)
 
     
     
-class core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(RegReadOnly):
+class core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -1580,7 +1580,7 @@ class core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(RegReadOnly)
 
         # build the field attributes
         
-        self.__BUILD_TIME:core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls = core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls(
+        self.__BUILD_TIME:core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls = core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=24,
@@ -1615,7 +1615,7 @@ class core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(RegReadOnly)
     # build the properties for the fields
     
     @property
-    def BUILD_TIME(self) -> core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls:
+    def BUILD_TIME(self) -> core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls:
         """
         Property to access BUILD_TIME field of the register
 
@@ -1647,7 +1647,7 @@ class core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(RegReadOnly)
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1678,7 +1678,7 @@ class core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(RegReadOnly)
 
     
     
-class core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(RegReadOnly):
+class core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -1711,7 +1711,7 @@ class core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(RegReadOnly)
 
         # build the field attributes
         
-        self.__BUILD_DATE:core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls = core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls(
+        self.__BUILD_DATE:core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls = core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1746,7 +1746,7 @@ class core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(RegReadOnly)
     # build the properties for the fields
     
     @property
-    def BUILD_DATE(self) -> core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls:
+    def BUILD_DATE(self) -> core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls:
         """
         Property to access BUILD_DATE field of the register
 
@@ -1778,7 +1778,7 @@ class core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(RegReadOnly)
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1809,7 +1809,7 @@ class core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(RegReadOnly)
 
     
     
-class core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(RegReadOnly):
+class core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -1842,7 +1842,7 @@ class core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(RegReadOn
 
         # build the field attributes
         
-        self.__BUILD_GITHASH:core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls = core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls(
+        self.__BUILD_GITHASH:core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls = core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -1877,7 +1877,7 @@ class core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(RegReadOn
     # build the properties for the fields
     
     @property
-    def BUILD_GITHASH(self) -> core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls:
+    def BUILD_GITHASH(self) -> core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls:
         """
         Property to access BUILD_GITHASH field of the register
 
@@ -1909,7 +1909,7 @@ class core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(RegReadOn
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -1940,7 +1940,7 @@ class core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(RegReadOn
 
     
     
-class core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(RegReadOnly):
+class core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -1975,7 +1975,7 @@ class core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(RegRea
 
         # build the field attributes
         
-        self.__JENKINS_BUILD_NUMBER:core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls = core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls(
+        self.__JENKINS_BUILD_NUMBER:core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls = core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -2010,7 +2010,7 @@ class core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(RegRea
     # build the properties for the fields
     
     @property
-    def JENKINS_BUILD_NUMBER(self) -> core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls:
+    def JENKINS_BUILD_NUMBER(self) -> core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls:
         """
         Property to access JENKINS_BUILD_NUMBER field of the register
 
@@ -2042,7 +2042,7 @@ class core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(RegRea
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     
@@ -2073,7 +2073,7 @@ class core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(RegRea
 
     
     
-class core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls(RegReadOnly):
+class core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls(RegReadOnly):
     """
     Class to represent a register in the register model
 
@@ -2106,7 +2106,7 @@ class core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls(RegReadOnly
 
         # build the field attributes
         
-        self.__FPGA_UPTIME:core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls = core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls(
+        self.__FPGA_UPTIME:core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls = core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls(
             parent_register=self,
             size_props=FieldSizeProps(
                 width=32,
@@ -2141,7 +2141,7 @@ class core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls(RegReadOnly
     # build the properties for the fields
     
     @property
-    def FPGA_UPTIME(self) -> core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls:
+    def FPGA_UPTIME(self) -> core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls:
         """
         Property to access FPGA_UPTIME field of the register
 
@@ -2173,7 +2173,7 @@ class core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls(RegReadOnly
     
     
                 
-    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls':
+    def get_child_by_system_rdl_name(self, name: Any) -> 'core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls':
         return super().get_child_by_system_rdl_name(name)
                 
     

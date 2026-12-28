@@ -22,7 +22,7 @@ from ....lib import FieldReadOnly, FieldWriteOnly, FieldReadWrite, Field
 # field definitions
     
     
-class core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0x14d737da8f96fe8e_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -58,7 +58,7 @@ class core_revision_csr_rdl_module_name_0_t_MODULE_NAME_0xa260838a9f3c192_cls(Fi
 
     
     
-class core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_name_1_t_MODULE_NAME_0x74799ef144002cf9_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -94,7 +94,7 @@ class core_revision_csr_rdl_module_name_1_t_MODULE_NAME_neg_0x33fc429312781b87_c
 
     
     
-class core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x759142810fbed46c_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -130,7 +130,7 @@ class core_revision_csr_rdl_module_name_2_t_MODULE_NAME_0x5506a9ff39bd2942_cls(F
 
     
     
-class core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_name_3_t_MODULE_NAME_0x6b60a4b4cf9f0bd6_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -166,7 +166,7 @@ class core_revision_csr_rdl_module_name_3_t_MODULE_NAME_neg_0x4ebf2cdb7184d288_c
 
     
     
-class core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf3254c0_cls(FieldReadWrite):
+class core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_0x73bafe9f7139d73d_cls(FieldReadWrite):
     """
     Class to represent a register field in the register model
 
@@ -202,7 +202,7 @@ class core_revision_csr_rdl_scratch_register_t_SCRATCH_REGISTER_neg_0x395b09b6cf
 
     
     
-class core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_revision_t_VERSION_REV_neg_0x25e2c4955becea9f_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -238,7 +238,7 @@ class core_revision_csr_rdl_module_revision_t_VERSION_REV_0x61ae1efc155008d_cls(
 
     
     
-class core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_revision_t_VERSION_MINOR_neg_0x1030c6cc9714f3e8_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -274,7 +274,7 @@ class core_revision_csr_rdl_module_revision_t_VERSION_MINOR_0x331e8f7ce1eeb066_c
 
     
     
-class core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d02_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x5e3b1cab86047b64_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -310,7 +310,7 @@ class core_revision_csr_rdl_module_revision_t_VERSION_MAJOR_neg_0x42167e19b6460d
 
     
     
-class core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_cls(FieldReadOnly):
+class core_revision_csr_rdl_module_revision_t_VERSION_ID_0x298db8479d8914ef_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -346,7 +346,7 @@ class core_revision_csr_rdl_module_revision_t_VERSION_ID_neg_0x7db5b876ed907819_
 
     
     
-class core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls(FieldReadWrite):
+class core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x10363145a69f6c30_cls(FieldReadWrite):
     """
     Class to represent a register field in the register model
 
@@ -382,7 +382,7 @@ class core_revision_csr_rdl_irq_enable_t_IRQ_ENABLE_0x315025ac2b300485_cls(Field
 
     
     
-class core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls(FieldReadWrite):
+class core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x522b65e9d5c5b038_cls(FieldReadWrite):
     """
     Class to represent a register field in the register model
 
@@ -418,7 +418,7 @@ class core_revision_csr_rdl_irq_pending_t_IRQ_PENDING_neg_0x68a593d756f63233_cls
 
     
     
-class core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls(FieldReadOnly):
+class core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x3770ab960235cf41_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -454,7 +454,7 @@ class core_revision_csr_rdl_irq_raw_t_IRQ_RAW_neg_0x2ee336e931930ff5_cls(FieldRe
 
     
     
-class core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls(FieldReadWrite):
+class core_revision_csr_rdl_irq_force_t_IRQ_FORCE_neg_0x16ea3d9b4a983475_cls(FieldReadWrite):
     """
     Class to represent a register field in the register model
 
@@ -490,7 +490,7 @@ class core_revision_csr_rdl_irq_force_t_IRQ_FORCE_0x7068ce26c288f6a4_cls(FieldRe
 
     
     
-class core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls(FieldReadOnly):
+class core_revision_csr_rdl_build_time_t_BUILD_TIME_0x6051d9f5e4a36eec_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -526,7 +526,7 @@ class core_revision_csr_rdl_build_time_t_BUILD_TIME_neg_0x2b94ca7d399b6145_cls(F
 
     
     
-class core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls(FieldReadOnly):
+class core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x8cea0dabe7794ec_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -562,7 +562,7 @@ class core_revision_csr_rdl_build_date_t_BUILD_DATE_neg_0x2c1400367a0b4fa8_cls(F
 
     
     
-class core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77_cls(FieldReadOnly):
+class core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x58bd559f228d241f_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -598,7 +598,7 @@ class core_revision_csr_rdl_build_githash_t_BUILD_GITHASH_neg_0x2472b5efd45c0a77
 
     
     
-class core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9ad90c9964b73bd_cls(FieldReadOnly):
+class core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_0x51a064124dcc04b9_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 
@@ -634,7 +634,7 @@ class core_revision_csr_rdl_jenkins_build_number_t_JENKINS_BUILD_NUMBER_neg_0x9a
 
     
     
-class core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x75482520c4c278e4_cls(FieldReadOnly):
+class core_revision_csr_rdl_fpga_uptime_t_FPGA_UPTIME_neg_0x6e5f595abcf9ba4f_cls(FieldReadOnly):
     """
     Class to represent a register field in the register model
 

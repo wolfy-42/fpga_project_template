@@ -57,27 +57,27 @@ from ..lib import NormalCallbackSet
 
 
 
-from ._registers import core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls
-from ._registers import core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls
-from ._registers import core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls
-from ._registers import core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls
-from ._registers import core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls
-from ._registers import core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls
-from ._registers import core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls
-from ._registers import core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls
-from ._registers import core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls
-from ._registers import core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls
-from ._registers import core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls
-from ._registers import core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls
-from ._registers import core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls
-from ._registers import core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls
-from ._registers import core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls
+from ._registers import core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls
+from ._registers import core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls
+from ._registers import core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls
+from ._registers import core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls
+from ._registers import core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls
+from ._registers import core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls
+from ._registers import core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls
+from ._registers import core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls
+from ._registers import core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls
+from ._registers import core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls
+from ._registers import core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls
+from ._registers import core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls
+from ._registers import core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls
+from ._registers import core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls
+from ._registers import core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls
 
 
 # addrmap, regfile, memor and register definitions
     
     
-class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
+class core_revision_csr_rdl_neg_0x106ab04e64b32946_cls(AddressMap):
     """
     Class to represent a address map in the register model
 
@@ -118,91 +118,91 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
 
         
             
-        self.__MODULE_NAME_0:core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls = core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls(
+        self.__MODULE_NAME_0:core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls = core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls(
                                                                      address=self.address+0,
                                                                      logger_handle=logger_handle+'.MODULE_NAME_0',
                                                                      inst_name='MODULE_NAME_0', parent=self)
         
             
-        self.__MODULE_NAME_1:core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls = core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls(
+        self.__MODULE_NAME_1:core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls = core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls(
                                                                      address=self.address+4,
                                                                      logger_handle=logger_handle+'.MODULE_NAME_1',
                                                                      inst_name='MODULE_NAME_1', parent=self)
         
             
-        self.__MODULE_NAME_2:core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls = core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls(
+        self.__MODULE_NAME_2:core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls = core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls(
                                                                      address=self.address+8,
                                                                      logger_handle=logger_handle+'.MODULE_NAME_2',
                                                                      inst_name='MODULE_NAME_2', parent=self)
         
             
-        self.__MODULE_NAME_3:core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls = core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls(
+        self.__MODULE_NAME_3:core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls = core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls(
                                                                      address=self.address+12,
                                                                      logger_handle=logger_handle+'.MODULE_NAME_3',
                                                                      inst_name='MODULE_NAME_3', parent=self)
         
             
-        self.__SCRATCH_REGISTER:core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls = core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls(
+        self.__SCRATCH_REGISTER:core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls = core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls(
                                                                      address=self.address+16,
                                                                      logger_handle=logger_handle+'.SCRATCH_REGISTER',
                                                                      inst_name='SCRATCH_REGISTER', parent=self)
         
             
-        self.__MODULE_REVISION:core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls = core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls(
+        self.__MODULE_REVISION:core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls = core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls(
                                                                      address=self.address+20,
                                                                      logger_handle=logger_handle+'.MODULE_REVISION',
                                                                      inst_name='MODULE_REVISION', parent=self)
         
             
-        self.__IRQ_ENABLE:core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls = core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls(
+        self.__IRQ_ENABLE:core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls = core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls(
                                                                      address=self.address+24,
                                                                      logger_handle=logger_handle+'.IRQ_ENABLE',
                                                                      inst_name='IRQ_ENABLE', parent=self)
         
             
-        self.__IRQ_PENDING:core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls = core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls(
+        self.__IRQ_PENDING:core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls = core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls(
                                                                      address=self.address+28,
                                                                      logger_handle=logger_handle+'.IRQ_PENDING',
                                                                      inst_name='IRQ_PENDING', parent=self)
         
             
-        self.__IRQ_RAW:core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls = core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls(
+        self.__IRQ_RAW:core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls = core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls(
                                                                      address=self.address+32,
                                                                      logger_handle=logger_handle+'.IRQ_RAW',
                                                                      inst_name='IRQ_RAW', parent=self)
         
             
-        self.__IRQ_FORCE:core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls = core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls(
+        self.__IRQ_FORCE:core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls = core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls(
                                                                      address=self.address+36,
                                                                      logger_handle=logger_handle+'.IRQ_FORCE',
                                                                      inst_name='IRQ_FORCE', parent=self)
         
             
-        self.__BUILD_TIME:core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls = core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls(
+        self.__BUILD_TIME:core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls = core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls(
                                                                      address=self.address+40,
                                                                      logger_handle=logger_handle+'.BUILD_TIME',
                                                                      inst_name='BUILD_TIME', parent=self)
         
             
-        self.__BUILD_DATE:core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls = core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls(
+        self.__BUILD_DATE:core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls = core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls(
                                                                      address=self.address+44,
                                                                      logger_handle=logger_handle+'.BUILD_DATE',
                                                                      inst_name='BUILD_DATE', parent=self)
         
             
-        self.__BUILD_GITHASH:core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls = core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls(
+        self.__BUILD_GITHASH:core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls = core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls(
                                                                      address=self.address+48,
                                                                      logger_handle=logger_handle+'.BUILD_GITHASH',
                                                                      inst_name='BUILD_GITHASH', parent=self)
         
             
-        self.__JENKINS_BUILD_NUMBER:core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls = core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls(
+        self.__JENKINS_BUILD_NUMBER:core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls = core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls(
                                                                      address=self.address+52,
                                                                      logger_handle=logger_handle+'.JENKINS_BUILD_NUMBER',
                                                                      inst_name='JENKINS_BUILD_NUMBER', parent=self)
         
             
-        self.__FPGA_UPTIME:core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls = core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls(
+        self.__FPGA_UPTIME:core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls = core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls(
                                                                      address=self.address+56,
                                                                      logger_handle=logger_handle+'.FPGA_UPTIME',
                                                                      inst_name='FPGA_UPTIME', parent=self)
@@ -212,7 +212,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
     def size(self) -> int:
         return 60
     @property
-    def MODULE_NAME_0(self) -> 'core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls':
+    def MODULE_NAME_0(self) -> 'core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls':
         """
         Property to access MODULE_NAME_0 
 
@@ -234,7 +234,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__MODULE_NAME_0
         
     @property
-    def MODULE_NAME_1(self) -> 'core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls':
+    def MODULE_NAME_1(self) -> 'core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls':
         """
         Property to access MODULE_NAME_1 
 
@@ -254,7 +254,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__MODULE_NAME_1
         
     @property
-    def MODULE_NAME_2(self) -> 'core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls':
+    def MODULE_NAME_2(self) -> 'core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls':
         """
         Property to access MODULE_NAME_2 
 
@@ -274,7 +274,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__MODULE_NAME_2
         
     @property
-    def MODULE_NAME_3(self) -> 'core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls':
+    def MODULE_NAME_3(self) -> 'core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls':
         """
         Property to access MODULE_NAME_3 
 
@@ -296,7 +296,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__MODULE_NAME_3
         
     @property
-    def SCRATCH_REGISTER(self) -> 'core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls':
+    def SCRATCH_REGISTER(self) -> 'core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls':
         """
         Property to access SCRATCH_REGISTER 
 
@@ -316,7 +316,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__SCRATCH_REGISTER
         
     @property
-    def MODULE_REVISION(self) -> 'core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls':
+    def MODULE_REVISION(self) -> 'core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls':
         """
         Property to access MODULE_REVISION 
 
@@ -338,7 +338,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__MODULE_REVISION
         
     @property
-    def IRQ_ENABLE(self) -> 'core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls':
+    def IRQ_ENABLE(self) -> 'core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls':
         """
         Property to access IRQ_ENABLE 
 
@@ -362,7 +362,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__IRQ_ENABLE
         
     @property
-    def IRQ_PENDING(self) -> 'core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls':
+    def IRQ_PENDING(self) -> 'core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls':
         """
         Property to access IRQ_PENDING 
 
@@ -392,7 +392,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__IRQ_PENDING
         
     @property
-    def IRQ_RAW(self) -> 'core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls':
+    def IRQ_RAW(self) -> 'core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls':
         """
         Property to access IRQ_RAW 
 
@@ -416,7 +416,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__IRQ_RAW
         
     @property
-    def IRQ_FORCE(self) -> 'core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls':
+    def IRQ_FORCE(self) -> 'core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls':
         """
         Property to access IRQ_FORCE 
 
@@ -440,7 +440,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__IRQ_FORCE
         
     @property
-    def BUILD_TIME(self) -> 'core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls':
+    def BUILD_TIME(self) -> 'core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls':
         """
         Property to access BUILD_TIME 
 
@@ -460,7 +460,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__BUILD_TIME
         
     @property
-    def BUILD_DATE(self) -> 'core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls':
+    def BUILD_DATE(self) -> 'core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls':
         """
         Property to access BUILD_DATE 
 
@@ -480,7 +480,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__BUILD_DATE
         
     @property
-    def BUILD_GITHASH(self) -> 'core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls':
+    def BUILD_GITHASH(self) -> 'core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls':
         """
         Property to access BUILD_GITHASH 
 
@@ -500,7 +500,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__BUILD_GITHASH
         
     @property
-    def JENKINS_BUILD_NUMBER(self) -> 'core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls':
+    def JENKINS_BUILD_NUMBER(self) -> 'core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls':
         """
         Property to access JENKINS_BUILD_NUMBER 
 
@@ -522,7 +522,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
         return self.__JENKINS_BUILD_NUMBER
         
     @property
-    def FPGA_UPTIME(self) -> 'core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls':
+    def FPGA_UPTIME(self) -> 'core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls':
         """
         Property to access FPGA_UPTIME 
 
@@ -557,67 +557,67 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
     # nodes:15
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_0"]) -> 'core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_0"]) -> 'core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_1"]) -> 'core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_1"]) -> 'core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_2"]) -> 'core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_2"]) -> 'core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_3"]) -> 'core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["MODULE_NAME_3"]) -> 'core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["SCRATCH_REGISTER"]) -> 'core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["SCRATCH_REGISTER"]) -> 'core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["MODULE_REVISION"]) -> 'core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["MODULE_REVISION"]) -> 'core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["IRQ_ENABLE"]) -> 'core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["IRQ_ENABLE"]) -> 'core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["IRQ_PENDING"]) -> 'core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["IRQ_PENDING"]) -> 'core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["IRQ_RAW"]) -> 'core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["IRQ_RAW"]) -> 'core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["IRQ_FORCE"]) -> 'core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["IRQ_FORCE"]) -> 'core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["BUILD_TIME"]) -> 'core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["BUILD_TIME"]) -> 'core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["BUILD_DATE"]) -> 'core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["BUILD_DATE"]) -> 'core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["BUILD_GITHASH"]) -> 'core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["BUILD_GITHASH"]) -> 'core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["JENKINS_BUILD_NUMBER"]) -> 'core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["JENKINS_BUILD_NUMBER"]) -> 'core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls': ...
                 
                 
     @overload
-    def get_child_by_system_rdl_name(self, name: Literal["FPGA_UPTIME"]) -> 'core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls': ...
+    def get_child_by_system_rdl_name(self, name: Literal["FPGA_UPTIME"]) -> 'core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls': ...
                 
 
     @overload
-    def get_child_by_system_rdl_name(self, name: str) -> Union['core_revision_csr_rdl_module_name_0_t_0x6da50e36c4583f03_cls', 'core_revision_csr_rdl_module_name_1_t_0x637f267aaf36b145_cls', 'core_revision_csr_rdl_module_name_2_t_neg_0x321f1823d6bd35b_cls', 'core_revision_csr_rdl_module_name_3_t_0x759bfa76fefea3f9_cls', 'core_revision_csr_rdl_scratch_register_t_0x591d0598d4015c66_cls', 'core_revision_csr_rdl_module_revision_t_0x1a75a3f898b84a83_cls', 'core_revision_csr_rdl_irq_enable_t_neg_0x2c6eaee2b8724c6b_cls', 'core_revision_csr_rdl_irq_pending_t_0x37d7ede07fd0e1f3_cls', 'core_revision_csr_rdl_irq_raw_t_0x3b7143cb8062e6ab_cls', 'core_revision_csr_rdl_irq_force_t_neg_0x672d27d03144f38c_cls', 'core_revision_csr_rdl_build_time_t_neg_0x4902847391154a23_cls', 'core_revision_csr_rdl_build_date_t_neg_0x57ab6fc9a3714591_cls', 'core_revision_csr_rdl_build_githash_t_neg_0x28ac0f47df18f2ff_cls', 'core_revision_csr_rdl_jenkins_build_number_t_0x3c31b96e019ae625_cls', 'core_revision_csr_rdl_fpga_uptime_t_neg_0x2a486ffa0a5679a5_cls', ]: ...
+    def get_child_by_system_rdl_name(self, name: str) -> Union['core_revision_csr_rdl_module_name_0_t_0x10bdebe948840fbc_cls', 'core_revision_csr_rdl_module_name_1_t_0x23436db1e01eb6e2_cls', 'core_revision_csr_rdl_module_name_2_t_neg_0x49403e00afa26a34_cls', 'core_revision_csr_rdl_module_name_3_t_neg_0x29b85d3e778ce662_cls', 'core_revision_csr_rdl_scratch_register_t_0x6b692b5e2775d272_cls', 'core_revision_csr_rdl_module_revision_t_0x7b6d421485b42ac8_cls', 'core_revision_csr_rdl_irq_enable_t_neg_0x3da41d64bef7614d_cls', 'core_revision_csr_rdl_irq_pending_t_neg_0x784734d0d4625916_cls', 'core_revision_csr_rdl_irq_raw_t_0x7e5267f582dd803f_cls', 'core_revision_csr_rdl_irq_force_t_0x658ff249d7f2a0c7_cls', 'core_revision_csr_rdl_build_time_t_0x7832160854dc51b7_cls', 'core_revision_csr_rdl_build_date_t_0x3482f367363280e5_cls', 'core_revision_csr_rdl_build_githash_t_0x6f0b367e637b0271_cls', 'core_revision_csr_rdl_jenkins_build_number_t_0xa863d5395858726_cls', 'core_revision_csr_rdl_fpga_uptime_t_neg_0x7ec35c1a2b383068_cls', ]: ...
 
     def get_child_by_system_rdl_name(self, name: Any) -> Any:
         return super().get_child_by_system_rdl_name(name)
@@ -662,7 +662,7 @@ class core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls(AddressMap):
     
 
 
-core_revision_csr_rdl_cls = core_revision_csr_rdl_neg_0x30c1ce1a5d6a98b2_cls
+core_revision_csr_rdl_cls = core_revision_csr_rdl_neg_0x106ab04e64b32946_cls
 
 if __name__ == '__main__':
     # dummy functions to demonstrate the class
